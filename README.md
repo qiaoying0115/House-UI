@@ -14,7 +14,7 @@ A Claude Code skill with the UI rules for **The House**, a pet grooming and boar
 Copy this folder into a project's `.claude/skills/house-ui/` (or `~/.claude/skills/house-ui/` for all projects). Claude Code loads it when you work on the site's UI, or when you ask for it with `/house-ui`.
 
 ```powershell
-git clone https://github.com/<owner>/house-ui-skill .claude/skills/house-ui
+git clone https://github.com/qiaoying0115/House-UI.git .claude/skills/house-ui
 ```
 
 The rules name files in the project (`Demo/wwwroot/css/app.css`, `Demo/Views/...`), so the skill is written for that codebase; the HCI and self-check references work for any web UI.
